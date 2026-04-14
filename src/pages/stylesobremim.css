@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+}
+
+.topo {
+    padding: 20px 40px;
+}
+
+.btn {
+    text-decoration: none;
+    background-color: #2a5298;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    padding: 40px 20px;
+    flex-wrap: wrap;
+}
+
+.foto {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #2a5298;
+}
+
+.texto {
+    max-width: 80%;
+}
+
+.texto h1 {
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.texto p {
+    color: #555;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+.sobre {
+    max-width: 800px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+.sobre h1 {
+    font-size: 3.2em;
+    text-align: left;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+.sobre h2 {
+    margin-top: 20px;
+    color: #2a5298;
+}
+
+.sobre p {
+    margin-top: 10px;
+    line-height: 1.6;
+    color: #555;
+}
+
+li {
+    margin-top: 10px;
+    line-height: 1.6;
+    color: #555;
+    list-style-type: none;
+}
+
+.sobre a {
+    color: #2a5298;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.sobre a:hover {
+    text-decoration: underline;
+}
